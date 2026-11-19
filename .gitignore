@@ -1,0 +1,7 @@
+__pycache__/
+logs/
+report/
+/data/
+*.pt
+results/runs/
+results/validation/report_raw.txt

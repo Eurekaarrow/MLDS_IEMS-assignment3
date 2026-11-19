@@ -1,0 +1,5 @@
+matplotlib==3.11.2
+numpy==2.5.4
+ray==2.60.0
+scipy==1.18.1
+torch==2.11.0+cu128

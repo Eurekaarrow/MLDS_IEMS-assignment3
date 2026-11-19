@@ -1,0 +1,13 @@
+clients: 100, samples: 31825 train+val, 3621 test
+samples per client: min 118, median 331, max 393
+digits 29.9%, uppercase 39.2%, lowercase 30.9%
+most frequent classes: 'O' 5.8%, 'e' 5.3%, 'S' 5.0%, 'l' 5.0%, 't' 4.2%
+least frequent classes: 'j' 56, 'p' 62, 'K' 65, 'y' 66, 'G' 67
+distinct classes per client: min 37, median 56, max 61
+TV distance client vs global label distribution: min 0.107, median 0.167, max 0.355
+user 25 (fewest samples): n=118, 41 classes, digits 47%, top: '7'x11, '0'x8, '6'x7, TV=0.355
+user 67 (most samples): n=393, 60 classes, digits 28%, top: 'e'x30, 'l'x25, 'O'x24, TV=0.133
+user 70 (median size): n=331, 54 classes, digits 30%, top: 'e'x25, 'O'x21, 't'x20, TV=0.149
+user 76 (most typical labels): n=339, 59 classes, digits 31%, top: 't'x22, 'e'x20, 'O'x18, TV=0.107
+user 27 (least typical labels): n=196, 44 classes, digits 9%, top: 't'x21, 'O'x16, 'e'x15, TV=0.332
+plots in /nfs/home/qme0129/projects/assignment3/results/data
